@@ -1,0 +1,32 @@
+# Dataset files and raw archives
+data/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.Python
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+
+# Local IDE configuration and internal files
+internal/
+
+# Operating system-generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
